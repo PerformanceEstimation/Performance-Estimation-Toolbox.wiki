@@ -24,9 +24,13 @@
 6. Download and install YALMIP and PESTO
 
       wget https://github.com/yalmip/YALMIP/archive/master.zip
+
       unzip master.zip
+
       rm master.zip
+
       wget https://github.com/AdrienTaylor/Performance-Estimation-Toolbox/archive/master.zip
+
       unzip master.zip
 
 7. Launch MATLAB (or command line version)
@@ -34,8 +38,11 @@
 8. In MATLAB command line: add to path, enabling MOSEK, YALMIP and PESTO to work together.
 
       addpath('~/mosek/9.2/toolbox/r2015a')
+
       addpath(genpath('~/YALMIP-master'))
+
       addpath(genpath('~/Performance-Estimation-Toolbox-master'))
+
       savepath
 
 9. Test the installation (MOSEK, YALMIP, and then PESTO)
