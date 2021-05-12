@@ -1,2 +1,1 @@
-Welcome to the Performance-Estimation-Toolbox wiki!
-.
+Setting up the toolbox & dependencies: [wiki](https://github.com/AdrienTaylor/Performance-Estimation-Toolbox/wiki/Toolbox-(and-dependencies)-installation)
