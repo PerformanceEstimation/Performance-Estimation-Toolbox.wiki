@@ -48,5 +48,7 @@
 9. Test the installation (MOSEK, YALMIP, and then PESTO)
 
       mosekopt
+
       yalmiptest
+
       H_FastGradientMethod
